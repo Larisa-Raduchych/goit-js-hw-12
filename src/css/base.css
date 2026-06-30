@@ -96,6 +96,21 @@ main:has(.back-link) {
   cursor: pointer;
 }
 
+.load-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 8px 16px;
+  width: 125px;
+  height: 40px;
+  margin: 34px auto;
+  background: #4e75ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
 .gallery {
   display: flex;
   flex-wrap: wrap;
