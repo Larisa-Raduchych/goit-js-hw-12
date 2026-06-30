@@ -64,10 +64,6 @@ main:has(.back-link) {
   }
 }
 
-.is-hidden {
-  display: none;
-}
-
 .form {
   display: flex;
   justify-content: center;
@@ -157,4 +153,8 @@ main:has(.back-link) {
 
 .info-value {
   font-size: 12px;
+}
+
+.is-hidden {
+  display: none;
 }
